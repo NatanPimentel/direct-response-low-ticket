@@ -34,6 +34,18 @@ When any single quiz question or sales-page section underperforms, **never swap 
 **Voice.** "Understanding became optional; judgment did not. Whoever doesn't know how to verify just outsources the error."
 **Source.** [@franklimgui · 2026-11-30](https://x.com/franklimgui/status/2127535696218853660), [@franklimgui · 2026-12-11](https://x.com/franklimgui/status/2131462386838126786) *(plus Radar de Ofertas PDF)*
 
+## Split your AI stack: run an abliterated model for copy and a frontier model for engineering
+**Principle.** Frontier models like Claude and Codex excel at frontend implementation and layout work, but their safety guardrails increasingly produce generic "AI slop" copy ("it's not X, it's Y") and trigger false-positive refusals on standard direct-response elements. Splitting your workflow—using an abliterated pay-as-you-go model for unfiltered direct-response angles, VSL scripts, and conversion widgets while keeping a frontier model as the "bricklayer" for page engineering—beats homogenized AI copy at a fraction of subscription cost.
+**Apply when.** Frontier models refuse standard direct-response landing-page components (such as live purchase notification popups) or dilute emotional pain points into bland, polite copy that prospects immediately recognize as AI-generated.
+**The move.**
+1. Create a pay-as-you-go account on **Refuseless** (minimum $5 deposit; $20 deposit can include a $5 bonus) and generate an API key.
+2. Install **OpenCode** as your local IDE/chat client, run `/connect`, select **Refuseless**, and paste your API key.
+3. Select the **paid abliterated DeepSeek** model—not the free tier, which is not abliterated and underperforms. For ultra-low-cost high-volume runs where slight quality drop is acceptable, use the **abliterated GLM** tier.
+4. Keep **Claude Opus** for frontend builds, video editing pipelines, and structural execution, while feeding swipe files and target pain points into abliterated DeepSeek for ad hooks, mini-VSL scripts (paired with lip-sync tools like `sync.so`), and conversion widgets (e.g., intermittent, non-spammy purchase notification toasts matching your page identity—tune display delay intervals down if popups feel too sparse).
+**Evidence.** Franklim spent **$6.24 total** in Refuseless credits while producing **2 mini-VSLs in a single overnight session** (combined with `sync.so` + Opus) and **400 new ads in one night**, plus building a mobile-responsive purchase-notification component for an Italian offer ported from Brazil in two prompts.
+**Voice.** "Opus does the bricklayer work while another AI commands it—in direct response, where not everything is sunshine and rainbows, generic 'AI slop' copy kills conversions."
+**Source.** [YouTube · 2026-12-03 — esse deepseek é a melhor ia pra lowticket, bora escalar com ela](https://www.youtube.com/watch?v=ed2VY14RNgU)
+
 ## Orchestrate specialized multi-agent departments with automated QA and paused ad-launch gates
 **Principle.** Single-chat prompting bottlenecks execution on the operator; organizing autonomous agents into functional departments with a dedicated reviewer and a hard human launch gate multiplies offer-testing throughput without risking silent ad-account disasters.
 **Apply when.** Running a high-velocity direct-response info-product operation across multiple offers or international markets with agent platforms like GrokBot.
@@ -56,6 +68,27 @@ When any single quiz question or sales-page section underperforms, **never swap 
 **Evidence.** Built *"Poucas e Boas"* (low-volume gym PR tracker PWA) live on a Meet call in 3 hours via Claude Code; cites a prior low-ticket micro-SaaS taken from zero to >R$1,000/day profit in under one week using direct-response traffic.
 **Voice.** "A dev spends two years polishing an app, and by launch the market is saturated — turn the pain into a 3-hour PWA MVP and test it with direct response immediately."
 **Source.** [YouTube · 2026-07-31 — copie e cole minha estratégia para criar um lowticket validado (qualquer um consegue)](https://www.youtube.com/watch?v=PaRAOuolB2s)
+
+## Draft landing-page specs in a chat LLM first, then spend builder credits strictly on rendering
+**Principle.** AI page builders like Lovable charge scarce credits for every message—spending those credits on exploratory questions, copy brainstorming, or vague prompts drains your balance before the layout stabilizes. Separating specification (cheap/free chat LLM) from rendering (paid AI builder) cuts token burn dramatically while producing cleaner first-pass pages.
+**Apply when.** Building or rebranding SaaS, checkout, or direct-response landing pages inside credit-metered vibe-coding builders like Lovable or Bolt.
+**The move.**
+1. Never use Lovable's prompt bar for ideation, strategy, or Q&A.
+2. Feed your reference landing page structure, brand name, offer details, and color palette into a free or low-effort general chat model (e.g., Claude on low reasoning effort) and ask it to output a complete, self-contained build specification prompt.
+3. Paste that finished specification directly into **Lovable** in Build mode to render the full layout in one shot, reserving remaining credits strictly for targeted copy and visual refinements.
+**Evidence.** Using Claude on low effort to synthesize the spec from a reference SaaS page, Franklim rendered a complete rebranded SaaS landing page structure in Lovable for just **2 credits** (balance moved from **305 to 303 tokens**).
+**Voice.** "I use Lovable's AI strictly to build sites—I never use it to ask questions."
+**Source.** [YouTube · 2026-07-23 — esse bug libera o lovable PRO grátis por 1 ano](https://www.youtube.com/watch?v=Kk5aU4KCtiI)
+
+## Cut vibe-coding SaaS spend through official partner-perk bundles
+**Principle.** Paying retail monthly subscriptions across every builder, workspace, and utility tool quietly erodes early-stage low-ticket margins. Major enterprise and professional platforms routinely bundle full-year partner licenses for AI builders and productivity tools inside official subscriber reward portals for a fraction of standalone retail cost.
+**Apply when.** Provisioning or renewing subscriptions for AI page builders (such as Lovable Pro), documentation tools, or utilities on a lean marketing budget.
+**The move.**
+1. Before paying standalone retail pricing (e.g., **$25/month** or ~$300/year for Lovable Pro), audit official partner-benefit portals attached to professional subscriptions you are eligible for (such as **LinkedIn Premium Business** partner perks).
+2. Confirm that partner rewards require an active paid tier rather than an unpaid trial, verify the exact redemption terms (e.g., LinkedIn Business's official partner rewards portal bundled **1 year of Lovable Pro with 300 credits**, plus 3 months of Notion, 3 months of YouTube Premium, 4 months of Headspace, and 3 months of NordVPN).
+3. Pay for the qualifying subscription month transparently (e.g., **R$69.99** on LinkedIn Business vs. R$130–150/month standalone for Lovable), redeem the official partner reward directly inside Lovable's reward flow, and cancel recurring renewal on the umbrella subscription if you do not need it ongoing.
+**Evidence.** Redeeming LinkedIn Premium Business's official partner bundle unlocked **1 full year of Lovable Pro + 300 starting credits** plus four additional SaaS perks for a single **R$69.99** charge versus **$25/month** retail.
+**Source.** [YouTube · 2026-07-23 — esse bug libera o lovable PRO grátis por 1 ano](https://www.youtube.com/watch?v=Kk5aU4KCtiI)
 
 ## Stop at 80% AI-coding mastery so micro-optimization doesn't cannibalize revenue
 **Principle.** For founders, the revenue gap between 80% mastery of AI coding tools and 100% obsession is near zero—yet the opportunity cost is catastrophic. Endless prompt tinkering, extra skills, and button-polishing feel productive while starving new offers, networking, and high-leverage deals.
@@ -118,6 +151,17 @@ When any single quiz question or sales-page section underperforms, **never swap 
 **Voice.** "In Lovable and Bolt you're already paying for Claude under the hood—moving to Claude Code in VS Code gives you roughly 10x the building mileage for the same money."
 **Source.** [YouTube · 2026-02-27 — como usar o claude code como alternativa ao lovable/bolt](https://www.youtube.com/watch?v=smAlfszevWM) · [YouTube · 2025-12-26 — Testei TODAS as I.As para Criação de Sites e esse foi o RESULTADO](https://www.youtube.com/watch?v=HXe1mzWoyl4) · [YouTube · 2025-10-01 — O BOLT.NEW V2.0 CHEGOU E É INSANO (a nova melhor i.a para criar sites)](https://www.youtube.com/watch?v=Pkw0EXptx5o)
 
+## Raise Starting Ad Capital via "Spec-Work First" AI Web, Motion, and n8n Service Delivery
+**Principle.** Operators starting with zero ad budget stall when they send generic cold pitches or grind low-payout clipping bounties. Delivering a finished, tailored proof-of-work sample upfront—leveraging AI web builders, high-craft motion editing, or pre-built workflow automations—eliminates buyer risk, triggers immediate reciprocity, and builds durable high-income skills while funding future paid-traffic tests.
+**Apply when.** Bootstrapping initial ad-testing capital from zero without an existing audience or paid-media bankroll.
+**The move.**
+1. **Path 1 — 10-minute AI spec landing pages:** Pick local professionals or creators you already follow (dentists, personal trainers, lawyers, nutritionists), build a clean upgraded landing page or custom link-in-bio in ~10 minutes with AI *before messaging them*, ask for feedback ("practicing my web skills—built this for you, want any tweaks?"), polish once, and close at R$100–200+ on your first deals.
+2. **Path 2 — Custom motion-ad sample for recurring retainers:** Create one sharp motion-graphics ad or promo tailored to an active infoproducer or local business and send it unsolicited as a free sample. Because businesses need ongoing creatives, a strong first video converts directly into high-ticket recurring work (and scales into international USD freelance clients).
+3. **Path 3 — Verticalized n8n workflow automations:** Deploy ready-made n8n automation pipelines (e.g., Instagram Story viewer → DM phone capture → WhatsApp offer sequence → payment → automated fulfillment) tailored to clinics, barbershops, pet shops, and nutritionists, pitching the concrete operational time/sales lift before configuring the workflow post-payment.
+**Evidence.** Franklim confirms he personally became a recurring client of a motion-video editor who closed him using this exact unsolicited custom-sample approach on his own brand; he notes skilled freelance motion editors in his network earn R$10,000+/month and shares a library of 2,000 verticalized n8n workflow templates across local-service niches.
+**Voice.** "Don't cold-pitch a service—build the sample in ten minutes first, hand it to them for free, and let them ask how to pay you."
+**Source.** [YouTube · 2026-01-26 — KEOTO: O Novo SaaS do Ruyter - Vale a Pena Entrar na Pirâmide?](https://www.youtube.com/watch?v=0KDwdReaGZU)
+
 ## Design AI pages for mobile scroll first—instant heroes and scroll-triggered motion
 **Principle.** Paid low-ticket traffic buys overwhelmingly on phones where mouse hover does not exist and delayed above-the-fold animations waste paid clicks—every AI build needs a dedicated mobile-scroll pass before launch.
 **Apply when.** Reviewing the first preview of any AI-generated sales page, quiz, or VSL container before pushing traffic.
@@ -147,3 +191,15 @@ When any single quiz question or sales-page section underperforms, **never swap 
 **Evidence.** Franklim built and monetized vibe-coded systems generating **R$100K+/month** without formal coding training, including bulk-migrating **1,945 existing community members** via CSV import into a custom Bolt + Supabase + Vercel hub.
 **Voice.** "If you just ask the AI for a 'New Post' button, it builds a pretty shell that saves nowhere—always prompt the full end-to-end flow from click to database and back."
 **Source.** [YouTube · 2025-09-29 — Como eu Crio Sistemas Complexos que Faturam +R$100K/mês com Vibe Coding (fundamentos)](https://www.youtube.com/watch?v=6oc0e7kKw54) · [YouTube · 2025-10-15 — SAAS DO ZERO ATÉ A ESCALA: RECEBENDO PAGAMENTOS E FAZENDO BANCO DE DADOS](https://www.youtube.com/watch?v=0qryCx72mLo)
+
+## Pair an LLM Prompt Architect with a Token-Metered Code Builder and Kill Brittle UI Widgets Early
+**Principle.** Typing casual, underspecified instructions directly into token-metered AI app builders wastes credits on broken layouts and language mismatches. Using a flat-rate reasoning LLM to architect structured specifications—and to diagnose UI bug screenshots—dramatically improves first-pass visual quality while preserving builder tokens, provided you cut over-engineered widgets fast.
+**Apply when.** Rapidly prototyping landing pages, interactive pre-sell funnels, or micro-apps in Bolt.new (or similar token-metered vibe-coding tools) on a lean budget.
+**The move.**
+1. **Run a two-stage pipeline (ChatGPT → Bolt.new):** Feed your offer details, checkout link, visual palette, and copy angle into a flat-rate LLM (e.g., ChatGPT Plus) to generate a comprehensive build prompt before pasting anything into Bolt.new.
+2. **Debug visually via screenshots:** When Bolt renders misaligned components, wrong copy language, or broken layouts, screenshot the broken UI, upload it to ChatGPT, and have ChatGPT draft a surgical repair prompt rather than burning Bolt tokens on trial-and-error text tweaks.
+3. **Pivot away from brittle mechanics immediately:** Complex physics/geometry widgets (like spinning prize wheels) routinely glitch in AI builders and burn tokens without converting better. Swap within minutes to simpler, deterministic interactive patterns (clickable treasure chests, card flips/reveals) that render cleanly on mobile.
+4. **Ship on free hosting:** Export/claim the Bolt deployment directly on Netlify and attach a custom domain for zero monthly hosting overhead.
+**Evidence.** Franklim built and deployed two complete interactive cart-to-checkout funnels in under 20 minutes each using ChatGPT Plus → Bolt.new → Netlify, abandoning a persistently buggy prize wheel in favor of a clean card-reveal interaction after two fix passes.
+**Voice.** "Always route your prompts through ChatGPT before sending them to Bolt—you write like an amateur, GPT turns it into a clean spec, and you stop burning builder tokens."
+**Source.** [YouTube · 2025-05-14 — Criando FUNIL GAMIFICADO na PRÁTICA (o novo igaming?)](https://www.youtube.com/watch?v=X4UmChMh9RQ)

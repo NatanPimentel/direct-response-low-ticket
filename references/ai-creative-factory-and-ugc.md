@@ -91,6 +91,17 @@
 **The move.** Run a two-chat workflow with **Google Nano Banana Pro** (Gemini 3 Pro Reasoning mode or **Google AI Studio Playground**): (1) in Chat 1, upload a proven high-converting reference layout (headline top, visual focal point middle, crossed-out price + limited-time promo bar bottom) and instruct it to output a structured Markdown spec containing **10 distinct headlines** adapted to your offer; (2) paste that Markdown spec into Chat 2 or AI Studio Playground configured at **2K resolution** and **1:1** (universal Feed/Stories/Reels placement) or **3:4** (Instagram portrait), verifying accurate Portuguese accents and cedillas (`ç`, `é`, `á`); (3) if the model outputs a combined grid/contact sheet, explicitly prompt it to export each variation individually (`creative 1`, `creative 2`, etc.) instead of screenshotting low-res crops.
 **Source.** [YouTube · 2025-11-24 — fazendo criativos em massa com a google nano banana pro - low ticket](https://www.youtube.com/watch?v=9xmvHoSOOM8)
 
+## Lock your own face into repeatable AI video ads with Sora 2 Cameo and bilingual prompts
+**Principle.** Pure text-to-video generations invent random faces every time, breaking founder recognition and multi-ad testing consistency. Sora 2's native **Cameo** feature registers your real face and voice once so you can cast yourself across unlimited ad settings and angles—and writing direction in English while locking spoken lines in Portuguese maximizes adherence and pronunciation accuracy.
+**Apply when.** You want to scale founder-led or personal-brand video creatives and hooks rapidly without booking camera setups for every variation.
+**The move.**
+1. Complete your Sora web profile first (handle, short bio, profile photo) before enrolling Cameo.
+2. Enroll your likeness via the **Sora mobile app** (Cameo creation is mobile-only; if the app is geo-restricted on iOS outside the US, temporarily switch the App Store country/region to the US to download—no VPN is required inside the app once installed). Complete the on-camera numeric voice check (Portuguese speech works natively).
+3. Configure Cameo access permissions and link your desktop account via **Invite Friends** so you can tag `@yourhandle` directly inside desktop generation prompts.
+4. Structure every prompt in **English** for camera, lighting, and scene direction, and explicitly specify `speaks in clear Portuguese: "<exact script>"`. Write detailed multi-sentence prompts—short prompts trigger awkward silence or hallucinated dialogue—and run multiple takes to select the cleanest delivery.
+**Voice.** "Always pass prompts in English so the model understands better, and explicitly tell it to speak in clear Portuguese with the exact lines you want."
+**Source.** [YouTube · 2025-10-06 — SORA 2 É INSANO! COMO FAZER VIDEOS COM SEU ROSTO E REMOVER A MARCA D'AGUA](https://www.youtube.com/watch?v=yCbr6qntjhA)
+
 ## Write video-AI direction in English while scripting spoken dialogue in the target language
 **Principle.** Video models understand framing, physics, and acting far better in English than in Portuguese—even when the character must speak Portuguese. Separating English visual direction from explicit target-language dialogue eliminates garbled opening audio.
 **Apply when.** Generating vertical 9:16 talking-character ads in non-English markets with Sora V2 or comparable text-to-video models.
@@ -105,6 +116,19 @@
 **Voice.** "Unlike generators that redraw the entire scene and deform everything, Nano Banana changes only what you ask—like Photoshop on a single line."
 **Source.** [YouTube · 2025-08-30 — Como CRIAR ou MODELAR CRIATIVOS em IMAGEM com a Google Nano Banana](https://www.youtube.com/watch?v=4qLFhCAX_Yc) · [YouTube · 2025-08-28 — Google Nano Banana: Como usar GRÁTIS a i.A 10x melhor que o CHAT GPT (Criativos + Experts infinitos)](https://www.youtube.com/watch?v=7D_AokOsD38)
 
+## Build recurring brand spokespersons image-first with ChatGPT, Kling AI, and native ElevenLabs lip-sync
+**Principle.** Text-to-video models struggle to reproduce the exact same spokesperson across dozens of creatives, whereas an image-anchored pipeline preserves identical facial identity across hundreds of scenes, outfits, and scripts. Pairing bespoke reference portraits with external native-accent voiceovers also eliminates uncanny foreign accents and avoids expensive built-in TTS charges.
+**Apply when.** Creating a consistent brand ambassador or recurring UGC-style video spokesperson for Reels, Stories, and paid social creatives across multiple outfits and angles.
+**The move.**
+1. **Generate and lock a bespoke base persona (ChatGPT Image):** Customize facial traits so your spokesperson does not clone generic templates. Iteratively correct framing for natural selfie posture (arm raised, eye contact into lens) and leave **generous headroom/negative space** so native social UI overlays (such as Instagram Q&A stickers) do not cover the face.
+2. **Preserve continuity across scenes:** Whenever generating a new wardrobe or environment variation (e.g., winter clothing), **re-attach the original reference image** in the prompt thread so identity fidelity does not drift.
+3. **Animate via Image-to-Video (Kling AI):** Upload the still image, select **10 seconds** (rather than 5s) for natural pacing, and keep the motion prompt concise and lip-sync-friendly—Kling truncates or ignores overly long prompts.
+4. **Synthesize native-accent audio (ElevenLabs) and upload externally:** Search community voices for verified native speakers of your target locale (e.g., Brazilian Portuguese via **Add to my voices**) instead of forcing English voices to speak Portuguese. Refine cadence and pronunciation using punctuation edits (swapping ellipses for exclamation marks, stripping quotes, separating question-read vs. reply tone) and match spoken length to your 10-second clip.
+5. **Run Kling AI Lip-Sync via uploaded audio** rather than paid built-in text-to-speech, then pair Q&A-scripted reels with native Instagram question stickers for seamless feed integration.
+**Evidence.** Franklim tested and iterated multiple voice takes using only **~100 of 3,000** free ElevenLabs credits while animating consistent multi-outfit 10-second clips in Kling AI.
+**Voice.** "The huge edge over Veo 3 is that image-to-video lets you build 300 videos with the exact same person instead of getting one good face you can never reproduce again."
+**Source.** [YouTube · 2025-06-18 — Como Criar IA do Job GRÁTIS e CONSISTENTE (Melhor que VEO3)](https://www.youtube.com/watch?v=i5DghcBGnFY)
+
 ## Pair free image-to-video animation with external voiceovers and 10-second clips for lip-sync avatars
 **Principle.** Generating character visuals, motion, and voice inside separate best-in-class free tools beats relying on one paid all-in-one generator. Matching clip duration to spoken pacing prevents abrupt mid-sentence lip-sync cutoffs.
 **Apply when.** Building custom talking avatars (stylized or realistic) for low-ticket ads or Reels with zero software spend.
@@ -117,6 +141,17 @@
 **Apply when.** Producing longer talking-head video ads or multi-minute VSLs where a single avatar must hold continuity across every scene.
 **The move.** Copy your sales-page text into GPT to generate a multi-scene narration script plus English **Style Instructions** (specifying speaker gender, tone, and cadence). Paste both into **Google AI Studio (`Generate Media → Gemini Speech Generation`, Flash model, Single-Speaker Audio)** to render a free master voice track. Upload the master audio into **Mirage Studio**, slicing it sequentially into **30-second chunks** (`0:00–0:30`, `0:30–1:00`, remainder) assigned to the exact same avatar (or an uploaded brand spokesperson image), then stitch the rendered clips in CapCut (tuning quick-cut settings or refining lip-sync if needed).
 **Source.** [YouTube · 2025-06-12 — MELHOR que a VEO3: Nova IA de VÍDEOS ULTRARREALISTAS Grátis e ILIMITADA](https://www.youtube.com/watch?v=CpWmhgYeOQI)
+
+## Control Veo 3 + Google Flow quality, credit burn, and scene isolation
+**Principle.** Raw text prompts in non-English languages and default Flow settings waste video-generation credits on degraded models, noisy batch outputs, and accidental visual cross-contamination between unrelated scenes. Disciplined prompt translation, project isolation, and center-safe framing turn Veo 3 into a reliable engine for 8-second hooks and extended VSL segments.
+**Apply when.** Producing realistic AI video hooks, spokesperson clips, or sequential VSL scenes inside Google Flow / Veo 3.
+**The move.**
+1. Draft your creative concept and exact Portuguese dialogue in **ChatGPT** first, instructing it to output a richly structured **English video prompt** that explicitly commands spoken Portuguese dialogue.
+2. Inside **Google Flow**, manually switch generation quality to **Highest (Veo 3)** so you do not burn time on legacy lower-quality models.
+3. Cap **outputs per prompt at 2** during iteration instead of 4, cutting credit burn in half while still giving a backup take.
+4. **Enforce context isolation:** always exit and open a **New Project** when switching to an unrelated scene or offer—staying inside the same Flow causes Veo 3 to bleed visual context from prior clips. Stay in the same Flow *only* when intentionally extending an 8-second base clip sequentially for longer VSL segments.
+5. When generating in native `16:9`, prompt the subject tightly centered so you can cleanly center-crop to `9:16` vertical for Reels and Stories. Always **download the rendered file** to inspect true smoothness rather than judging choppy in-browser previews.
+**Source.** [YouTube · 2025-05-28 — Google VEO3: Plano PAGO de GRAÇA + Como criar CRIATIVOS, VSL e PROVAS SOCIAIS](https://www.youtube.com/watch?v=f0_ZUllDhAQ)
 
 ## Sell the tangible method with SMART headlines and validate static ads over a strict 72-hour window
 **Principle.** Static low-ticket ads hit ROI faster than video (though they fatigue sooner and need quick variations, while video scales deeper). Pairing mechanism-specific SMART headlines with a disciplined 72-hour test window prevents killing viable ads on noisy Day-1 data.

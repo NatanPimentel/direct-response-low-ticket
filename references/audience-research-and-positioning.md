@@ -48,6 +48,17 @@
 **Voice.** "Between 'make R$10,000/month' and 'make R$200/day selling sweets at Minas Gerais São João,' she buys the second every time — it has regional identity, a believable goal, and a unique mechanism."
 **Source.** [YouTube · 2026-05-28 — Como criar LowTicket Sazonal com IA](https://www.youtube.com/watch?v=ChTrFedFha0)
 
+## Reject Commodity Clipping-for-Views Traps and Build Owned Identity Instead of Faceless Reach
+**Principle.** View-bounty clipping networks are a brilliant cheap-distribution engine for platform owners and major influencers, but a low-margin trap for the clippers doing the work. Faceless repost pages suffer from near-zero product conversion and immediate commoditization as hundreds of clippers publish identical cuts in real time—leaving you with exhausted hours and zero owned brand equity.
+**Apply when.** Deciding whether to spend organic creation hours inside a pay-per-view clipping marketplace, a faceless theme/meme page, or promoting commoditized affiliate courses instead of building an owned brand or offer.
+**The move.**
+1. **Run the realistic CPM math before committing time:** Broad viral text/meme impressions do not translate to video views on a single influencer's face, and R$0.50 per 1,000 views demands massive, sustained video volume just to match entry-level freelance income—while live-clipping competitions force real-time labor against hundreds of identical reposts.
+2. **Prioritize owned identity over raw vanity reach:** Accept smaller initial view counts on a profile carrying your own voice, brand, or specialized skill; owned authority monetizes at a fraction of the audience size required by faceless repost accounts.
+3. **Own the asset instead of renting margins:** Just as AI made creating your own digital product faster than promoting low-margin affiliate courses, building your own branded audience or service asset keeps 100% of the compounding equity.
+**Evidence.** Franklim audited Keoto's clipping model (~R$0.50/1k views) against his own abandoned 500,000-follower faceless motivational Instagram page (single posts hitting ~700,000 likes and 50M impressions; videos peaking at 3M views), reporting that attempting to sell aligned make-money offers in the bio generated virtually zero sales because followers do not buy from faceless repost accounts.
+**Voice.** "Nobody buys from a faceless repost page—even with 500,000 followers and 50 million impressions, you're just building someone else's brand for pennies."
+**Source.** [YouTube · 2026-01-26 — KEOTO: O Novo SaaS do Ruyter - Vale a Pena Entrar na Pirâmide?](https://www.youtube.com/watch?v=0KDwdReaGZU)
+
 ## Anchor generic promises in a named Unique Mechanism and outcome-framed bonuses
 **Principle.** Commodity promises ("sell more on iFood", "sleep better") read like scams unless anchored in a logical **Unique Mechanism** explaining *why* the method works, SMART specificity, and bonuses framed around measurable outcomes rather than raw file formats.
 **Apply when.** Drafting or auditing low-ticket headlines, ad scripts, bonuses, and pricing cards — especially when using LLMs that default to flattering feedback.

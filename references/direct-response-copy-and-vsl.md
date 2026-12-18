@@ -109,6 +109,18 @@ Confirm the buyer leaves Move 5 thinking *"it was never my fault"*; that is the 
 **Voice.** "Weird names nobody remembers don't count—name the villain of your offer in three words or fewer."
 **Source.** [@franklimgui · 2026-12-09](https://x.com/franklimgui/status/2130743959400202298), [@franklimgui · 2026-12-07](https://x.com/franklimgui/status/2130014110234337697) *(plus 17 slides Do Desejo à Oferta)*
 
+## Spell Out a Concrete "To-Do" Mechanism and Enforce Checkout Hygiene—Never Imitate Mega-Influencer Sloppiness
+**Principle.** Mega-influencers with tens of millions of followers can convert massive top-of-funnel launches on pure lifestyle promises ("to-be" copy), vague deliverables, and buggy checkout pages because celebrity trust overrides friction. Direct-response operators running cold traffic without celebrity equity will bleed conversion rate unless their sales page explains the exact concrete "to-do" mechanism and every checkout trust asset renders cleanly.
+**Apply when.** Writing sales-page copy or auditing checkout UX for cold-traffic info-products, especially when modeling a viral celebrity launch funnel.
+**The move.**
+1. **Balance "to-be" aspiration with a clear "to-do" Unique Mechanism:** Keep accessible beginner hooks (no prior experience, side-income friendly, clear result guarantee) for top-of-funnel appeal, but explicitly state *what concrete system or asset* the buyer will execute—never leave mid-funnel prospects guessing what they are actually buying.
+2. **QA every checkout conversion detail across mobile and desktop:** Verify that testimonial photos, product banners (high-resolution on both mobile and desktop), and call-to-action button styling render cleanly before sending traffic.
+3. **Use realistic urgency timers:** Avoid resetting round-number countdowns (e.g., an exact `00:30` timer restarting on every page refresh); use believable odd-numbered durations tied to genuine offer windows.
+4. **Match front-end price to authority + scarcity:** High-authority launches can successfully anchor R$2,470/year (12x R$247) even to mass-market buyers via installment framing, whereas unknown cold-traffic brands must earn that trust through tight mechanism clarity and flawless UX.
+**Evidence.** Teardown of Ruyter's launch (640k+ live viewers, 40k+ claimed front-end sales at R$2,470/year, R$116M+ claimed live revenue) revealed vague "to-be" sales copy that omitted the actual SaaS-building mechanism, broken testimonial avatars on the checkout during peak launch hours, low-res banners, square-glitching CTA buttons, and a resetting 30-second timer—errors survived solely due to ~30M-follower authority.
+**Voice.** "Don't act like you have 30 million followers—you don't. You need a clear 'to-do' mechanism and tight checkout execution on every single page."
+**Source.** [YouTube · 2025-11-12 — O LANÇAMENTO DO RUYTER FOI UMA FARSA? ANÁLISE DO FUNIL INTEIRO](https://www.youtube.com/watch?v=MDVwfqNyk5U)
+
 ## Launch Black Friday early and match promo mechanics to margin structure
 **Principle.** Starting Black Friday campaigns in early November captures peak buying intent weeks before ad auctions explode on the actual date—provided the discount mechanic fits each business model's unit economics.
 **Apply when.** Planning seasonal November promotions across SaaS, courses/communities, multi-SKU e-commerce, or low-ticket offers.

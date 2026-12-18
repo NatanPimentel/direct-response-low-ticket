@@ -102,3 +102,13 @@
 **Evidence.** Live testing on a Bolt-built storefront deployed on Hostinger confirmed real-time unauthorized domain detection, instant full-domain redirect back to the original site, checkout-button link restoration, and live official-site notice replacement.
 **Voice.** "It left the cloner's domain and redirected straight to mine—recovering stolen traffic instead of building offers for free for everyone else."
 **Source.** [YouTube · 2025-04-22 — Como eu protejo minha OFERTA e AUMENTO meu LUCRO (testei o anticlone)](https://www.youtube.com/watch?v=M3PCqKIdcno)
+
+## Protect low-ticket margins from flat gateway fees and audit every static checkout CTA before launch
+**Principle.** On R$7–R$29 front-end offers, fixed per-transaction fees plus high percentage takes silently erase net profit—and shipping bloated CMS pages or unverified multi-button HTML templates leaks both conversion speed and paid clicks. Choosing lean gateway fee structures and deploying audited static HTML subfolders protects every dollar of front-end ROAS.
+**Apply when.** Selecting a payment processor for a low-ticket product or publishing a static HTML sales page adapted from your own reusable multi-tier templates.
+**The move.**
+1. **Audit gateway unit economics before onboarding:** Avoid high-fee processors on sub-R$30 tickets—Franklim flags gateways charging **~10% + R$1 per transaction** (such as Perfect Pay) as margin-destructive and favors cleaner low-ticket processors like **Kirvano** or **Cakto**.
+2. **Deploy lightweight static HTML subfolders:** Host your sales page (`index.html` + assets) cleanly inside a dedicated folder on your own domain (e.g., `yourdomain.com/offer-1/`) for fast mobile loads without WordPress overhead.
+3. **Mandatory multi-CTA checkout QA:** Whenever reusing your own static HTML template across a new offer or price tier, run a global `Ctrl+F` search in `index.html` for all checkout URLs—especially on **two-tier pricing pages** where each button points to a separate checkout link—update every instance, save, and click-test every CTA live in a fresh browser tab before launching ads.
+**Evidence.** On a R$7 entry product, a **10% + R$1** fee eats ~24% of gross revenue before ad spend, taxes, or refunds—making gateway choice a direct ROAS lever.
+**Source.** [YouTube · 2025-03-18 — Como Achar Oferta que da pra Escalar, clonar Entregável e clonar Pagina de Vendas em Menos de 10m ✅](https://www.youtube.com/watch?v=BXGKmUCVetA)
